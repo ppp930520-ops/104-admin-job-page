@@ -65,6 +65,55 @@ li{padding-left:0;margin:5px 0}
  .card{padding:18px 16px}h2{font-size:18px}.definition{grid-template-columns:94px minmax(0,1fr);font-size:13px}
  .tag{font-size:12px;padding:3px 10px}
 }
+
+/* Responsive repair: mobile-first overflow and stacking fixes */
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+img,svg,video,iframe{max-width:100%}
+.topbar{min-width:0;gap:8px}
+.navlinks{min-width:0;overflow:hidden}
+.jobhead-inner,.page,.layout,.main,.sidebar,.card,.sidecard{min-width:0}
+.jobtitle{min-width:0;flex-wrap:wrap;align-items:flex-start}
+.jobtitle>span{min-width:0;overflow-wrap:anywhere}
+.job-actions{flex-shrink:0}
+.definition>div{min-width:0;overflow-wrap:anywhere;word-break:normal}
+.card li,.card p{overflow-wrap:anywhere}
+.taglist{min-width:0}
+@media(max-width:950px){
+  .layout{grid-template-columns:minmax(0,1fr)}
+  .sidebar{grid-template-columns:minmax(0,1fr)}
+  .jobtitle{flex-wrap:wrap}
+}
+@media(max-width:600px){
+  body{font-size:14px}
+  .topbar{height:auto;min-height:42px;padding:7px 10px;display:flex;justify-content:center}
+  .navlinks{display:none}
+  .logo{position:static;transform:none;font-size:18px;line-height:1.4}
+  .jobhead{padding:12px 14px}
+  .jobtitle{display:flex;flex-direction:column;gap:7px;min-height:0;font-size:17px;line-height:1.5}
+  .jobtitle>span{width:100%;overflow-wrap:anywhere}
+  .jobtitle small{font-size:11px}
+  .job-actions{width:100%;margin:4px 0 0;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;white-space:normal}
+  .job-actions .apply{min-width:0;min-height:38px;padding:6px 16px;flex:0 0 auto}
+  .subnav{font-size:13px;gap:8px;flex-wrap:wrap;line-height:1.5;margin-top:9px}
+  .page{margin:12px auto 32px;padding:0 10px}
+  .layout{gap:12px}
+  .card,.sidecard{padding:17px 15px;border-radius:5px;margin-bottom:12px}
+  h2{font-size:18px;line-height:1.45;margin-bottom:12px}
+  h3{font-size:15px;line-height:1.5}
+  .definition{grid-template-columns:88px minmax(0,1fr);gap:6px 7px;font-size:13px;line-height:1.7}
+  .definition strong{overflow-wrap:anywhere}
+  .taglist{gap:6px}
+  .tag{white-space:normal;max-width:100%;overflow-wrap:anywhere;font-size:12px;padding:4px 9px}
+  ul{padding-left:19px}
+  li{margin:7px 0}
+  .sidecard .apply{width:100%}
+}
+@media(max-width:360px){
+  .definition{grid-template-columns:78px minmax(0,1fr);font-size:12px}
+  .job-actions{font-size:12px}
+  .job-actions .apply{padding:6px 11px}
+}
+
 </style>
 </head>
 <body>
