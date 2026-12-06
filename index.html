@@ -114,6 +114,39 @@ img,svg,video,iframe{max-width:100%}
   .job-actions .apply{padding:6px 11px}
 }
 
+
+/* iPhone / narrow viewport hardening */
+@media(max-width:950px){
+  html,body{overflow-x:hidden!important;width:100%!important}
+  .topbar{height:auto;min-height:48px;padding:8px 12px;justify-content:center;overflow:hidden}
+  .topbar .navlinks,.topbar .tools{display:none!important}
+  .topbar .logo{position:static;transform:none;margin:0 auto;font-size:20px;white-space:nowrap}
+  .jobhead{padding:12px 16px}
+  .jobhead-inner{width:100%;max-width:100%}
+  .jobtitle{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:7px;min-height:0;width:100%;font-size:19px;line-height:1.5;white-space:normal}
+  .jobtitle>span{display:block;width:100%;min-width:0;white-space:normal;overflow-wrap:anywhere;word-break:normal}
+  .jobtitle small{display:block;font-size:12px}
+  .jobtitle .job-actions{display:flex!important;flex-direction:row!important;align-items:center;justify-content:space-between;width:100%;max-width:100%;margin:4px 0 0;gap:8px;white-space:normal;font-size:14px}
+  .jobtitle .job-actions .apply{min-width:0;flex:0 0 auto;padding:7px 15px}
+  .subnav{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;line-height:1.5;margin-top:9px}
+  .page{width:100%;max-width:100%;margin:12px auto 32px;padding:0 10px}
+  .layout{display:grid;grid-template-columns:minmax(0,1fr)!important;gap:12px}
+  .main,.sidebar,.card,.sidecard{width:100%;min-width:0;max-width:100%}
+  .card,.sidecard{padding:18px 16px;margin-bottom:12px}
+  .definition{grid-template-columns:88px minmax(0,1fr);gap:6px 8px}
+  .definition>div{min-width:0;overflow-wrap:anywhere}
+  .taglist{display:flex;flex-wrap:wrap}
+  .tag{white-space:normal;max-width:100%;overflow-wrap:anywhere}
+  .card p,.card li{overflow-wrap:anywhere}
+  .sidebar{display:grid;grid-template-columns:minmax(0,1fr)!important;gap:12px}
+}
+@media(max-width:380px){
+  .jobtitle{font-size:17px}
+  .jobtitle .job-actions{font-size:12px}
+  .jobtitle .job-actions .apply{padding:6px 10px}
+  .definition{grid-template-columns:76px minmax(0,1fr)}
+}
+
 </style>
 </head>
 <body>
