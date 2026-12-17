@@ -182,6 +182,22 @@ img,svg,video,iframe{max-width:100%}
  .company-tabs .company-follow{font-size:12px;padding:7px 10px}
 }
 
+
+.company-tabs a{display:block;text-decoration:none;padding:17px 24px;color:#333;font-size:18px;font-weight:600;white-space:nowrap}
+.company-tabs a:first-child{color:#f28b16;border-bottom:4px solid #f28b16}
+.company-tabs a.company-follow{margin-left:auto;border:1px solid #f28b16;color:#f28b16;border-radius:5px;padding:9px 42px;font-weight:400}
+.company-detail-page{margin-top:14px}
+.company-detail-page .main{width:100%}
+#company-intro,#company-products,#company-benefits,#job-opening{scroll-margin-top:16px}
+@media(max-width:950px){
+ .company-tabs a{font-size:14px;padding:14px 13px}
+ .company-tabs a.company-follow{margin:0 12px 0 auto;padding:8px 15px}
+}
+@media(max-width:420px){
+ .company-tabs a{font-size:12px;padding:12px 10px}
+ .company-tabs a.company-follow{font-size:12px;padding:7px 10px}
+}
+
 </style>
 </head>
 <body>
@@ -198,10 +214,34 @@ img,svg,video,iframe{max-width:100%}
   <div class="company-logo"><img src="https://static.104.com.tw/b_profile/cust_picture/8000/28710848000/logo.png?v=20260903151359" alt="MPS Monolithic Power Systems 標誌"></div>
   <div class="company-heading">MPS_芯源系統有限公司 <span class="foreign">外商</span></div>
   <div class="company-followers">2,661 人正在關注</div>
-  <div class="company-tabs"><span>公司介紹</span><span>主要商品</span><span>福利制度</span><span>工作機會</span><span>求職 Q&amp;A</span><span class="company-follow">關注公司</span></div>
+  <nav class="company-tabs"><a href="#company-intro">公司介紹</a><a href="#company-products">主要商品</a><a href="#company-benefits">福利制度</a><a href="#job-opening">工作機會(35)</a><a href="#job-opening">求職 Q&amp;A</a><a class="company-follow" href="#job-opening">關注公司</a></nav>
  </div>
 </section>
 
+<main class="page company-detail-page">
+ <section class="main">
+  <article class="card" id="company-intro">
+   <h2>公司介紹</h2>
+   <div class="definition">
+    <strong>產業類別</strong><div>IC 設計相關業</div>
+    <strong>聯絡人</strong><div>MPS HR</div>
+    <strong>資本額</strong><div>新台幣 22 億 1,850 萬元</div>
+    <strong>員工人數</strong><div>290 人</div>
+    <strong>公司地址</strong><div>新北市汐止區新台五路一段 97 號 29 樓</div>
+    <strong>公司網址</strong><div><a href="https://www.monolithicpower.com/en" target="_blank" rel="noopener">monolithicpower.com</a></div>
+   </div>
+   <h3>公司簡介</h3>
+   <p>MPS（Monolithic Power Systems）為類比半導體公司，成立於 1997 年，提供高效能、節能且具成本效益的半導體解決方案，產品應用涵蓋雲端運算、汽車、工業、消費性電子、通訊、AI 系統及醫療設備等領域。</p>
+   <p>MPS 採無晶圓廠（Fabless）營運模式，並與晶圓代工夥伴合作運用自有製程技術。公司於美國那斯達克上市，並於美國、台灣及其他國家設有據點。</p>
+  </article>
+  <article class="card" id="company-products">
+   <h2>主要商品／服務項目</h2>
+   <p>電源 IC 設計，提供小型化、高效能且易於使用的電源管理解決方案，應用於雲端運算、汽車、工業、高端消費性電子、通訊、機器人及生物醫學等領域，並提供客戶技術支援。</p>
+  </article>
+ </section>
+</main>
+
+<section id="job-opening">
 <section class="jobhead">
  <div class="jobhead-inner">
   <div class="jobtitle">
@@ -307,5 +347,6 @@ img,svg,video,iframe{max-width:100%}
   </aside>
  </div>
 </main>
+</section>
 </body>
 </html>
